@@ -1,0 +1,5 @@
+@model AccountInput
+@{ ViewData["Title"]="Register"; }
+<section class="auth panel"><p class="eyebrow">CS2 ESPORTS DATABASE</p><h1>Register</h1><form asp-action="Register" method="post"><div asp-validation-summary="All" class="error"></div>
+<label asp-for="Username">Хэрэглэгчийн нэр</label><input asp-for="Username" required maxlength="100">
+<label asp-for="Email">Gmail</label><input asp-for="Email" type="email" placeholder="player@gmail.com" required><label asp-for="Password">Нууц үг (6+ тэмдэгт)</label><input asp-for="Password" type="password" required minlength="6"><button>Үргэлжлүүлэх</button></form><p class="muted">Google нууц үгээ бүү ашигла. Энэ бол тусдаа сургалтын бүртгэл; Gmail эзэмшлийг баталгаажуулахгүй.</p><a asp-action="Register">Бүртгүүлэх</a> · <a asp-action="Login">Нэвтрэх</a></section>

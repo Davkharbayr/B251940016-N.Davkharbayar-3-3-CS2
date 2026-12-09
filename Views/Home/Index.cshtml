@@ -1,0 +1,3 @@
+@model List<Team>
+@{ViewData["Title"]="Нүүр";}
+<section class="hero"><p class="eyebrow">COUNTER-STRIKE 2 / WORLD RANKING</p><h1>THE ROAD<br>TO <span>VICTORY.</span></h1><p>Дэлхийн шилдэг багууд, тоглогчид, амжилтын мэдээлэл.</p><a class="button" asp-action="Teams">Top 20 баг үзэх →</a><a class="button secondary" asp-action="Compare">Тоглогч харьцуулах</a></section><div class="notice">HLTV 2025-12-15 өдрийн архивын чансаа. Одоогийн чансаа биш.</div><h2>TOP 5 / ARCHIVE</h2>@foreach(var t in Model){<a class="rank" asp-action="Team" asp-route-id="@t.Id"><strong>#@t.Ranking</strong><span>@t.Name</span><small>@t.Points pts →</small></a>}

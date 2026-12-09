@@ -1,0 +1,2 @@
+@model List<Achievement>
+<h1>HALL OF <span>FAME</span></h1><p class="muted">Бүртгэсэн амжилтууд (бүрэн жагсаалт биш).</p>@foreach(var a in Model){<div class="rank"><strong>🏆</strong><span>@a.Title<br><small>@a.Team.Name @(a.Player?.Nickname) · @a.Placement</small></span><a href="@a.SourceUrl">Эх сурвалж</a></div>}
